@@ -1,5 +1,6 @@
 # Papers
 * LoTSS clustering [paper](https://arxiv.org/abs/1908.10309)
+* Catherine's random method [paper](https://arxiv.org/pdf/1711.05201.pdf)
 
 # Websites
 * LOTSS [data release](https://lofar-surveys.org/releases.html)
