@@ -7,4 +7,5 @@
 * COSMO19 [presentation](https://indico.cern.ch/event/782784/contributions/3485160/attachments/1901374/3138824/COSMO19LoTSSCosmology_Schwarz.pdf)
 
 # To-do
-* Check if we should cut on `Peak_flux` or `Total_flux`.
+* Check if we should cut on `Peak_flux` or `Total_flux`. 
+  - For things to match the numbers on table 4, it needs to be Total_flux.
