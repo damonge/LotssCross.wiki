@@ -6,6 +6,7 @@
 * LOTSS [data release](https://lofar-surveys.org/releases.html)
 * COSMO19 [presentation](https://indico.cern.ch/event/782784/contributions/3485160/attachments/1901374/3138824/COSMO19LoTSSCosmology_Schwarz.pdf)
 
-# To-do
-* Check if we should cut on `Peak_flux` or `Total_flux`. 
-  - For things to match the numbers on table 4, it needs to be Total_flux.
+# Default settings (as of 07/04/2020)
+* Flux cuts should be in `Total_flux`, and the threshold should be `I_thr=2` (2 mJy).
+* Probability maps should be computed from the `mean` noise maps (as opposed to the `median` ones).
+* The fiducial pixelization will be nside=2048. `mask_d.fits` and the probability maps are generated at a pixelization of nside=256, but we will `ud_grade` them to 2048.
